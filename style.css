@@ -579,6 +579,13 @@ main {
     margin-bottom: 1.4rem;
 }
 
+.case-study-summary {
+    font-size: 1.9rem;
+    color: var(--text-color);
+    line-height: 1.6;
+    margin-bottom: 1.6rem;
+}
+
 .case-study-disclaimer {
     font-size: 1.55rem;
     font-style: italic;

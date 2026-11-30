@@ -138,9 +138,11 @@ def main():
         write_block(name, BLOCK, (
             '        <a href="/project.html" class="case-study-back" id="cs-back">%s</a>\n'
             '        <h1 id="cs-title">%s</h1>\n'
+            '        <p class="case-study-summary" id="cs-summary">%s</p>\n'
             '        <p class="case-study-disclaimer" id="cs-disclaimer">%s</p>\n'
             '        <div id="cs-body">\n%s\n        </div>'
-            % (escape(data["back"]), escape(data["title"]), escape(data["disclaimer"]),
+            % (escape(data["back"]), escape(data["title"]), escape(data["summary"]),
+               escape(data["disclaimer"]),
                render_body(data["sections"], svgs[name]))
         ))
 

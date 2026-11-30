@@ -11,6 +11,7 @@
     "page_description": "How I migrated a live store from OpenCart 1.5.6.4 to 3.0.3.8: 2,000+ products and 70,000+ orders, reconciled table by table, with no business interruption.",
     "back": "Back to Projects",
     "title": "E-Commerce Platform Upgrade (OpenCart 1.5 to 3.0)",
+    "summary": "Rebuilt a store two major versions behind on OpenCart 3.0 and migrated 70,000+ orders with their original IDs, with order volume holding steady through the cutover.",
     "disclaimer": "A sanitized write-up of the e-commerce platform upgrade I carried out as the sole developer at Fuel Cell Store. Product details and proprietary code are omitted, leaving the approach and engineering decisions.",
     "sections": [
       {
@@ -110,6 +111,7 @@
     "page_description": "我如何将线上商店从 OpenCart 1.5.6.4 迁移到 3.0.3.8：2000 多个商品、7 万多条历史订单，逐表对账，业务不中断。",
     "back": "返回项目",
     "title": "电商平台升级（OpenCart 1.5 到 3.0）",
+    "summary": "把落后两个大版本的商城重建到 OpenCart 3.0，迁移 70,000+ 条历史订单并保留原订单号，切换前后订单量保持平稳。",
     "disclaimer": "这是一份脱敏的案例分析。我作为唯一开发者，在 Fuel Cell Store 独立完成了这次电商平台升级。产品细节与专有代码已省略，这里只谈思路和工程决策。",
     "sections": [
       {
